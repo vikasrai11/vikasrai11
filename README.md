@@ -28,10 +28,10 @@ I'm an **Offensive Security Consultant at SecurityLit** with 3+ years testing we
 ![Docker](https://skillicons.dev/icons?i=docker)
 ![AWS](https://skillicons.dev/icons?i=aws)
 
+### 🧰 Skills
+`Penetration Testing` · `Web & API Security` · `Active Directory` · `Privilege Escalation` · `OWASP Top 10` · `Python`
+
+### 📜 Certifications
+HTB CPTS · eJPT (INE) · TryHackMe Jr Penetration Tester (Top 5%)
 `Burp Suite Pro` · `Nmap` · `NetExec` · `BloodHound` · `Metasploit` · `SQLMap` · `ffuf` · `Impacket` · `Mimikatz`
 
-### 📊 GitHub Analytics
-<p align="center">
-  <img height="170em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=vikasrai11&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  <img height="170em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs?username=vikasrai11&layout=compact&langs_count=6&theme=algolia"/>
-</p>
