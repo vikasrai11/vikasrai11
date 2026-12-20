@@ -2,7 +2,7 @@
 
 ![Typing SVG](https://readme-typing-svg.herokuapp.com?font=comfortaa&color=ffffff&size=24&width=600&lines=Offensive+Security+Consultant+%40+SecurityLit;HTB+CPTS+%C2%B7+eJPT+Certified;Web+%7C+API+%7C+Internal+%7C+Active+Directory+Pentester;Bug+Hunter+%26+Python+Developer)
 
-<img align="right" alt="hacker" width="380" src="https://raw.githubusercontent.com/vikasrai11/vikasrai11/main/hacker.gif">
+<img align="right" alt="hacker" width="380" src="https://raw.githubusercontent.com/vikasrai11/vikasrai11/main/hackergif.gif">
 
 ### 👨‍💻 About Me
 I'm an **Offensive Security Consultant at SecurityLit** with 3+ years testing web applications, APIs, internal networks and Active Directory for enterprise, healthcare and insurance clients. I find and exploit real vulnerabilities and write client-ready reports with proof-of-concepts and remediation.
