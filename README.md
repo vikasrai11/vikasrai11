@@ -29,7 +29,7 @@ I'm an **Offensive Security Consultant at SecurityLit** with 3+ years testing we
 ![AWS](https://skillicons.dev/icons?i=aws)
 
 ### 🧰 Skills
-`Penetration Testing` · `Web & API Security` · `Active Directory` · `Privilege Escalation` · `OWASP Top 10` · `Python`
+`Penetration Testing` · `Web & API Security` · `Active Directory` · `Privilege Escalation` · `OWASP Top 10` · `Python` · `Burp Suite Pro` · `Nmap` · `NetExec` · `BloodHound` · `Metasploit` · `SQLMap` · `ffuf` · `Impacket` · `Mimikatz`
 
 ### 📜 Certifications
 HTB CPTS · eJPT (INE) · TryHackMe Jr Penetration Tester (Top 5%)
