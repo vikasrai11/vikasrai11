@@ -33,5 +33,4 @@ I'm an **Offensive Security Consultant at SecurityLit** with 3+ years testing we
 
 ### 📜 Certifications
 HTB CPTS · eJPT (INE) · TryHackMe Jr Penetration Tester (Top 5%)
-`Burp Suite Pro` · `Nmap` · `NetExec` · `BloodHound` · `Metasploit` · `SQLMap` · `ffuf` · `Impacket` · `Mimikatz`
 
